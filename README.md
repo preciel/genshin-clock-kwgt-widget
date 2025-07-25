@@ -1,2 +1,2 @@
-# genshin-clock-kwgt-widget
+# Genshin Impact clock widget for KWGT on Android
 
